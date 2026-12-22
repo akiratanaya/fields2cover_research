@@ -1,7 +1,10 @@
+import os
+
 import fields2cover as f2c
 import math
 
-DATA_PATH ="/home/akiratanaya/Fields2Cover/data/"
+# Set F2C_DATA_PATH if the Fields2Cover data folder is elsewhere
+DATA_PATH = os.path.join(os.environ.get("F2C_DATA_PATH", os.path.expanduser("~/Fields2Cover/data")), "")
 
 field = f2c.Parser().importFieldGml(DATA_PATH + "test1.xml")
 f2c.Transform.transformToUTM(field)
