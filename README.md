@@ -24,3 +24,5 @@ Python experiments for learning coverage path planning with [Fields2Cover](https
 ```bash
 python3 "part1:basic_types.py"
 ```
+
+Part 8 reads data from `~/Fields2Cover/data`. Set `F2C_DATA_PATH` to use another folder.
